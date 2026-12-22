@@ -34,3 +34,18 @@ views:
       note.Finished: 44
       note.Compound: 187
     rowHeight: medium
+  - type: table
+    name: Stocks expiring soon
+    filters:
+      and:
+        - Finished != true
+        - UseBy < (now() + "2 month")
+    order:
+      - file.name
+      - Compound
+      - Concentration
+      - UseBy
+    sort:
+      - property: UseBy
+        direction: ASC
+    rowHeight: medium

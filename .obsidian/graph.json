@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "path:experiments  ",
+  "search": "path:experiments",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -8,21 +8,21 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:experiments  ",
+      "query": "path:experiments",
       "color": {
         "a": 1,
         "rgb": 14048348
       }
     },
     {
-      "query": "path:dailynotes  ",
+      "query": "path:dailynotes",
       "color": {
         "a": 1,
         "rgb": 14069084
       }
     },
     {
-      "query": "path:stocks-samples  ",
+      "query": "path:stocks-samples",
       "color": {
         "a": 1,
         "rgb": 65344

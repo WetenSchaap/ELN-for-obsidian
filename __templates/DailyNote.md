@@ -10,14 +10,17 @@ const day = parseInt(dateString.slice(6, 8), 10);
 const dateToday = new Date(year, month, day);
 
 const dateTomorrow = new Date(dateToday);
-dateTomorrow.setDate(dateToday.getDate() + 2);
+dateTomorrow.setDate(dateToday.getDate() + 1);
 
 const dateYesterday = new Date(dateToday);
-dateYesterday.setDate(dateToday.getDate() - 0);
+dateYesterday.setDate(dateToday.getDate() - 1);
 
-// Convert the new date back to the YYYYMMDD format
-const TomorrowString = dateTomorrow.toISOString().slice(0, 10).replace(/-/g, '');
-const YesterdayString = dateYesterday.toISOString().slice(0, 10).replace(/-/g, '');
+// Convert the dates back to the YYYYMMDD format.
+// Use the local date components: toISOString() is UTC-based and would shift the date for many timezones.
+const toYMD = (d) =>
+  "" + d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0");
+const TomorrowString = toYMD(dateTomorrow);
+const YesterdayString = toYMD(dateYesterday);
 %>
 << [[<% YesterdayString %>]] | [[<% TomorrowString %>]] >>
 
@@ -29,6 +32,8 @@ const YesterdayString = dateYesterday.toISOString().slice(0, 10).replace(/-/g, '
 
 ## Running experiments
 
-![[Experiments.base]]
+![[Experiments.base#Kanban]]
+
+
 ## Random notes
 

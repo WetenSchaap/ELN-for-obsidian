@@ -1,6 +1,5 @@
 {
   "format": "YYYYMMDD",
   "folder": "dailynotes",
-  "template": "__templates/DailyNote",
-  "autorun": true
+  "template": "__templates/DailyNote"
 }

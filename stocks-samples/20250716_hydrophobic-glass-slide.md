@@ -1,6 +1,6 @@
 ---
 CreationDate: 20250829
-UseBy:
+UseBy: 2027-06-30
 Compound: hydrophobic glass slide
 Location: Drawer
 Finished: false

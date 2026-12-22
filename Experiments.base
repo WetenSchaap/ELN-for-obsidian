@@ -6,7 +6,7 @@ views:
     name: Current experiments
     filters:
       and:
-        - Completed != true
+        - Stage != "Completed ✅"
     order:
       - file.name
       - Title
@@ -17,8 +17,8 @@ views:
     order:
       - file.name
       - Title
-      - Completed
       - StartDate
+      - Stage
     sort:
       - property: file.name
         direction: DESC
@@ -40,7 +40,7 @@ views:
     name: Stale Experiments
     filters:
       and:
-        - Completed == false
+        - Stage != "Completed ✅"
         - file.ctime < (now() - "1 month")
     order:
       - file.name
@@ -52,3 +52,20 @@ views:
     rowHeight: medium
     columnSize:
       note.Title: 273
+  - type: kanban
+    name: Kanban
+    filters:
+      or:
+        - Stage != "Completed ✅"
+        - EndDate > date(now()-"5 days")
+        - file.mtime > date(now()-"5 days")
+    groupBy:
+      property: Stage
+      direction: ASC
+    groupOrder:
+      - Planning 💡
+      - In Progress 🔨
+      - Completed ✅
+    order:
+      - file.name
+      - Title

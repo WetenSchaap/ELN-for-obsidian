@@ -27,9 +27,12 @@
     "StartDate": "date",
     "EndDate": "date",
     "creationDate": "date",
-    "TeachDate": "date",
     "excalidraw-embed-md": "checkbox",
     "Attending": "multitext",
-    "UseBy": "date"
+    "UseBy": "date",
+    "excalidraw-anchors": "multitext",
+    "excalidraw-thumbnail": "text",
+    "excalidraw-export-internal-links": "checkbox",
+    "Stage": "text"
   }
 }

@@ -1,32 +1,92 @@
 {
   "recentFiles": [
     {
+      "basename": "Stocks & Samples",
+      "path": "Stocks & Samples.base"
+    },
+    {
+      "basename": "20250829_Vanilin",
+      "path": "stocks-samples/20250829_Vanilin.md"
+    },
+    {
       "basename": "Readme",
       "path": "Readme.md"
+    },
+    {
+      "basename": "Meetings & Talks",
+      "path": "Meetings & Talks.base"
     },
     {
       "basename": "Quick-start guide",
       "path": "Quick-start guide.md"
     },
     {
+      "basename": "Experiments",
+      "path": "Experiments.base"
+    },
+    {
+      "basename": "20250829_PJMS01",
+      "path": "experiments/20250829_PJMS01.md"
+    },
+    {
+      "basename": "20250901_PJMS01",
+      "path": "experiments/20250901_PJMS01.md"
+    },
+    {
       "basename": "DailyNote",
       "path": "__templates/DailyNote.md"
+    },
+    {
+      "basename": "20250910",
+      "path": "dailynotes/20250910.md"
+    },
+    {
+      "basename": "20250829",
+      "path": "dailynotes/20250829.md"
+    },
+    {
+      "basename": "20250830",
+      "path": "dailynotes/20250830.md"
+    },
+    {
+      "basename": "20250831",
+      "path": "dailynotes/20250831.md"
+    },
+    {
+      "basename": "20250901",
+      "path": "dailynotes/20250901.md"
     },
     {
       "basename": "Experiment",
       "path": "__templates/Experiment.md"
     },
     {
+      "basename": "Spreadsheets",
+      "path": "Spreadsheets.base"
+    },
+    {
+      "basename": "Long-term todo",
+      "path": "Long-term todo.md"
+    },
+    {
+      "basename": "20250829_PJMS02",
+      "path": "experiments/20250829_PJMS02.md"
+    },
+    {
+      "basename": "Quick-start guide 2026-12-22_15.39.10.excalidraw",
+      "path": "__media/Quick-start guide 2026-12-22_15.39.10.excalidraw.md"
+    },
+    {
+      "basename": "20250829_meeting-with-collaborator",
+      "path": "meetings/20250829_meeting-with-collaborator.md"
+    },
+    {
       "basename": "swinkelsNetworksLimitedValencyPatchy2024",
       "path": "literature/swinkelsNetworksLimitedValencyPatchy2024.md"
-    },
+    }
   ],
-  "omittedPaths": [
-    ""
-  ],
+  "omittedPaths": [],
   "omittedTags": [],
   "updateOn": "file-open",
-  "omitBookmarks": false,
-  "maxLength": null,
-  "openType": "tab"
+  "omitBookmarks": false
 }
